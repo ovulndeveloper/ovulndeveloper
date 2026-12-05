@@ -9,7 +9,7 @@
 </a>
 
 <p>
-  <a href="https://ovulndeveloper.github.io/ovulndeveloper/">
+  <a href="https://ovulndeveloper.github.io/">
     <img src="https://img.shields.io/badge/Website-Visit-238636?style=for-the-badge&logo=firefox-browser&logoColor=white" alt="Website" />
   </a>
   <a href="https://github.com/apt-6">
@@ -42,7 +42,7 @@ Everything below is deployed and usable right now.
 
 | Site | URL | What it is |
 | --- | --- | --- |
-| **Portfolio & product site** | https://ovulndeveloper.github.io/ovulndeveloper/ | Engineering notes, PixVelo pages, tooling and project documentation. |
+| **Portfolio & product site** | https://ovulndeveloper.github.io/ | Portfolio, project index, and links to every live tool. |
 | **OnionVuln-Ai organization** | https://github.com/apt-6 | Home of the defensive browser tools and the ATLAS directory. |
 | **Browser toolbox** | https://apt-6.github.io/tools/ | Four privacy tools that run in the browser. |
 | **PHISHLENS** | https://apt-6.github.io/phishlens/ | URL threat inspector for phishing triage. |
@@ -97,7 +97,7 @@ A searchable index of OSINT, threat-intelligence, dark-web monitoring and privac
 
 </div>
 
-PixVelo brings image compression, conversion, batch processing, cropping, previewing, and file workflow tools together in a desktop application. The source repository is private; the product pages and screenshots are on the [portfolio site](https://ovulndeveloper.github.io/ovulndeveloper/#products).
+PixVelo brings image compression, conversion, batch processing, cropping, previewing, and file workflow tools together in a desktop application. The source repository is private; the screenshots and product details are on the [PixVelo product page](https://ovulndeveloper.github.io/ovulndeveloper/#products).
 
 | Area | Highlights |
 |---|---|
@@ -160,7 +160,7 @@ PixVelo brings image compression, conversion, batch processing, cropping, previe
 
 <div align="center">
 
-[GitHub](https://github.com/ovulndeveloper) · [Website](https://ovulndeveloper.github.io/ovulndeveloper/) · [OnionVuln-Ai](https://github.com/apt-6) · [OnionVuln](https://onionvuln.github.io)
+[GitHub](https://github.com/ovulndeveloper) · [Website](https://ovulndeveloper.github.io/) · [OnionVuln-Ai](https://github.com/apt-6) · [OnionVuln](https://onionvuln.github.io)
 
 <br />
 
