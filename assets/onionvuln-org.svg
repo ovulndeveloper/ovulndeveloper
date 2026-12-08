@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 360" width="1200" height="360" role="img" aria-label="OnionVuln-Ai organization - apt-6">
+  <defs>
+    <linearGradient id="accent" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#58A6FF"/>
+      <stop offset=".55" stop-color="#2ee6a8"/>
+      <stop offset="1" stop-color="#d9a441"/>
+    </linearGradient>
+    <linearGradient id="title" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0" stop-color="#ffffff"/>
+      <stop offset="1" stop-color="#9fb6c9"/>
+    </linearGradient>
+    <radialGradient id="glowA" cx="10%" cy="0%" r="60%">
+      <stop offset="0" stop-color="#58A6FF" stop-opacity=".18"/>
+      <stop offset="1" stop-color="#58A6FF" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="glowB" cx="92%" cy="10%" r="55%">
+      <stop offset="0" stop-color="#d9a441" stop-opacity=".14"/>
+      <stop offset="1" stop-color="#d9a441" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="36" height="36" patternUnits="userSpaceOnUse">
+      <path d="M36 0 H0 V36" fill="none" stroke="#ffffff" stroke-opacity=".04" stroke-width="1"/>
+    </pattern>
+  </defs>
+
+  <rect x="1" y="1" width="1198" height="358" rx="26" fill="#070a10" stroke="#1b2636" stroke-width="2"/>
+  <rect x="1" y="1" width="1198" height="358" rx="26" fill="url(#grid)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="26" fill="url(#glowA)"/>
+  <rect x="1" y="1" width="1198" height="358" rx="26" fill="url(#glowB)"/>
+
+  <!-- onion mark -->
+  <g transform="translate(150 140)">
+    <ellipse rx="52" ry="62" fill="#0a1119" stroke="url(#accent)" stroke-width="3"/>
+    <ellipse rx="35" ry="44" fill="none" stroke="#58A6FF" stroke-opacity=".5" stroke-width="2"/>
+    <ellipse rx="20" ry="27" fill="none" stroke="#2ee6a8" stroke-opacity=".55" stroke-width="2"/>
+    <circle r="6" fill="#d9a441"/>
+    <path d="M0 -62 q6 -18 18 -24" stroke="#2ee6a8" stroke-width="3" fill="none" stroke-linecap="round"/>
+  </g>
+
+  <text x="250" y="118" fill="url(#title)" font-family="'Segoe UI', Inter, system-ui, sans-serif"
+        font-size="46" font-weight="700" letter-spacing="-1">OnionVuln-Ai</text>
+  <text x="252" y="152" fill="#58A6FF" font-family="'Cascadia Code', Consolas, monospace"
+        font-size="15" letter-spacing="1.5">@apt-6 · GITHUB ORGANIZATION</text>
+  <text x="252" y="184" fill="#8b9bb0" font-family="'Segoe UI', Inter, system-ui, sans-serif"
+        font-size="16">Defensive browser tools, OSINT directories and privacy utilities.</text>
+
+  <g font-family="'Segoe UI', Inter, system-ui, sans-serif">
+    <text x="252" y="266" fill="#e6edf6" font-size="34" font-weight="700">5+</text>
+    <text x="252" y="292" fill="#5d6d82" font-size="13" letter-spacing="1.5">OPEN-SOURCE TOOLS</text>
+    <text x="510" y="266" fill="#e6edf6" font-size="34" font-weight="700">6,767</text>
+    <text x="510" y="292" fill="#5d6d82" font-size="13" letter-spacing="1.5">OSINT RESOURCES INDEXED</text>
+    <text x="800" y="266" fill="#e6edf6" font-size="34" font-weight="700">100%</text>
+    <text x="800" y="292" fill="#5d6d82" font-size="13" letter-spacing="1.5">PRIVACY-FIRST, LOCAL</text>
+  </g>
+  <path d="M470 236 v58 M760 236 v58" stroke="#1b2636" stroke-width="1.5"/>
+
+  <text x="1150" y="330" text-anchor="end" fill="#5d6d82"
+        font-family="'Cascadia Code', Consolas, monospace" font-size="12">github.com/apt-6</text>
+</svg>
