@@ -17,6 +17,10 @@
   </a>
 </p>
 
+<p align="center">
+  <samp>DEVELOPER · SECURITY RESEARCHER · TOOL MAKER · OPEN SOURCE</samp>
+</p>
+
 </div>
 
 ## 👁 About
@@ -52,6 +56,17 @@ I work on **security tooling, reverse engineering, desktop apps and open-source 
 </div>
 
 **OnionVuln-Ai** is my GitHub organization ([@apt-6](https://github.com/apt-6)): the home of defensive browser tools, the ATLAS directory and privacy utilities. Everything is open source, runs locally where possible and collects nothing.
+
+<div align="center">
+  <img src="assets/onionvuln-accounts.svg" alt="OnionVuln accounts and organizations" width="100%">
+</div>
+
+<p align="center">
+  <a href="https://github.com/apt-6"><img src="https://img.shields.io/badge/%40apt--6-OnionVuln--Ai-d9a441?style=flat-square&logo=github&logoColor=white" alt="@apt-6"></a>
+  <a href="https://github.com/75ocial"><img src="https://img.shields.io/badge/%4075ocial-2ee6a8?style=flat-square&logo=github&logoColor=0a0b0d" alt="@75ocial"></a>
+  <a href="https://github.com/rook-mei"><img src="https://img.shields.io/badge/%40rook--mei-58A6FF?style=flat-square&logo=github&logoColor=white" alt="@rook-mei"></a>
+  <a href="https://github.com/onionvuln"><img src="https://img.shields.io/badge/%40onionvuln-8957e5?style=flat-square&logo=github&logoColor=white" alt="@onionvuln"></a>
+</p>
 
 ## 📌 Featured
 
@@ -97,7 +112,7 @@ I work on **security tooling, reverse engineering, desktop apps and open-source 
 
 <div align="center">
 
-[GitHub](https://github.com/ovulndeveloper) · [Website](https://ovulndeveloper.github.io/) · [OnionVuln-Ai](https://github.com/apt-6) · [OnionVuln](https://onionvuln.github.io)
+[GitHub](https://github.com/ovulndeveloper) · [Website](https://ovulndeveloper.github.io/) · [OnionVuln](https://onionvuln.github.io) · [OnionVuln-Ai](https://github.com/apt-6) · [75ocial](https://github.com/75ocial) · [Rook Mei](https://github.com/rook-mei)
 
 <br>
 
