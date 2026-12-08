@@ -1,8 +1,6 @@
 <div align="center">
 
-# OɴɪᴏɴVᴜʟɴ
-
-<samp>independent developer · open-source builder · security researcher</samp>
+<img src="assets/onionvuln-banner.svg" alt="OnionVuln - independent developer, open-source builder, security researcher" width="100%">
 
 <a href="https://github.com/ovulndeveloper?tab=followers">
   <img src="https://img.shields.io/github/followers/ovulndeveloper?label=Follow&style=flat&logo=github&color=2ea043" alt="Follow">
