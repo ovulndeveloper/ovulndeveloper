@@ -5,8 +5,8 @@
 <br>
 
 <a href="https://github.com/ovulndeveloper?tab=followers"><img src="https://img.shields.io/github/followers/ovulndeveloper?style=flat-square&label=followers&labelColor=0b1226&color=22d3ee" alt="followers"></a>
-<img src="https://img.shields.io/badge/public%20repos-23-a855f7?style=flat-square&labelColor=0b1226" alt="23 public repositories">
-<img src="https://img.shields.io/badge/stars%20earned-14-fbbf24?style=flat-square&labelColor=0b1226" alt="14 stars">
+<img src="https://img.shields.io/badge/public%20repos-10-a855f7?style=flat-square&labelColor=0b1226" alt="10 public repositories">
+<img src="https://img.shields.io/badge/stars%20earned-7-fbbf24?style=flat-square&labelColor=0b1226" alt="7 stars">
 <img src="https://img.shields.io/badge/organizations-4-34d399?style=flat-square&labelColor=0b1226" alt="4 organizations">
 <a href="https://ovulndeveloper.github.io/"><img src="https://img.shields.io/badge/website-visit-0969da?style=flat-square&labelColor=0b1226" alt="website"></a>
 
@@ -66,7 +66,7 @@ gambling, adult, censorship and more) — one domain per line, globally de-dupli
 | [**@apt-6**](https://github.com/apt-6) · *OnionVuln-Ai* | Defensive security tooling, browser tools, OSINT directory | 6 | 4 |
 | [**@urldate**](https://github.com/urldate) | Open domain intelligence — active, DNS-verified blocklists | 2 | 1 |
 | [**@75ocial**](https://github.com/75ocial) | Board, shop and community space for developers and hackers | 3 | 1 |
-| [**@rook-mei**](https://github.com/rook-mei) | Research and experiments — dark-web and threat-actor indexes | 2 | 0 |
+| [**@rook-mei**](https://github.com/rook-mei) | Research and experiments — dark-web and threat-actor indexes | 2 | 1 |
 
 <div align="center">
 
